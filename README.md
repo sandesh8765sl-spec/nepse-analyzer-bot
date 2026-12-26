@@ -71,10 +71,9 @@ To run the tests: `venv\Scripts\python.exe -m pytest -q`
 
 ## How it was built
 
-I am a civil engineer, not a professional programmer. I designed this bot and directed its development in stages
-with AI coding assistants (Claude and Codex). At each stage I set the requirements, tested the bot on live market
-data, and reviewed the backtest results before approving the next stage. The stage-by-stage log is in
-[`PROGRESS.md`](PROGRESS.md), and the working rules I gave the assistants are in [`CLAUDE.md`](CLAUDE.md).
+I am a civil engineer, not a professional programmer. I designed this bot and directed its development in stages.
+At each stage I set the requirements, tested the bot on live market data, and reviewed the backtest results before
+approving the next stage. The stage-by-stage log is in [`PROGRESS.md`](PROGRESS.md).
 
 ## Disclaimer
 

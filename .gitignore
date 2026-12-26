@@ -18,8 +18,9 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 
-# Tooling
-.claude/
+# Hidden tool folders
+.*/
+!.github/
 
 # Large research data that can be rebuilt (python -m nepse_bot.backtest.panel)
 reports/**/panel*.csv.gz
